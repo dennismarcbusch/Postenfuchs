@@ -38,6 +38,7 @@ Nicht ohne Rückfrage ändern. Begründungen und verworfene Alternativen stehen 
 13. Projektname „Postenfuchs“.
 14. Lizenzen: Firmware GPL-3.0, Hardware-Unterlagen CERN-OHL-S (Version 2), Anleitung und Dokumentation CC BY-SA 4.0.
 15. Bauteile von deutschen Händlern, bei Bedarf von mehreren Shops.
+16. Öffentliches Repository: <https://github.com/dennismarcbusch/Postenfuchs>. Keine Namen, Läuferlisten oder Ergebnisse von Schülerinnen und Schülern einchecken.
 
 ## Nicht-Ziele
 

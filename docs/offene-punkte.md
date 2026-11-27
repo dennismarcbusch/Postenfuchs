@@ -33,4 +33,4 @@ Keine offenen Punkte mehr.
 
 15. **Schreibschutz der Chips.**
 16. **Feinere Zeitauflösung.** Ein Byte je Stempel ist dafür reserviert.
-17. **Projekt-Webseite und öffentliches Repository.**
+17. **Projekt-Webseite.** Das öffentliche Repository gibt es seit dem 28.11.2026 (E21).

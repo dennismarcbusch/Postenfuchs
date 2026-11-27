@@ -110,7 +110,7 @@ Jeder Eintrag nennt die Entscheidung, den Grund und die verworfenen Alternativen
 - **Entscheidung:** Das Projekt heißt „Postenfuchs“. Der Arbeitstitel „OL-Station“ entfällt. Die Dokumente sprechen weiter von der „Station“ als Gerät am Posten.
 - **Grund:** Deutscher Name wie Anleitung und Bedienoberfläche, passt auch für Handgerät und QR-Option.
 - **Nicht gewählt:** „OpenIdent“ (bisheriger Ordnername), „OpenPunch“, „Posten31“.
-- **Offen:** Eine einfache Websuche am 27.11.2026 fand kein gleichnamiges Projekt. Eine Markenrecherche steht vor der Veröffentlichung noch aus.
+- **Offen:** Eine einfache Websuche am 27.11.2026 fand kein gleichnamiges Projekt. Eine Markenrecherche steht noch aus, obwohl das Repository seit dem 28.11.2026 öffentlich ist (E21).
 
 ## E16 Lizenzen
 
@@ -153,3 +153,9 @@ Jeder Eintrag nennt die Entscheidung, den Grund und die verworfenen Alternativen
 - **Grund:** Ein Werkzeug für Bauen, Laden und Testen. Der XIAO ESP32-C3 wird als Board `seeed_xiao_esp32c3` unterstützt.
 - **Lizenzprüfung:** Nach den Angaben in den Paketen vom 28.11.2026: PlatformIO Core und die Plattform Apache-2.0, Arduino-Kern LGPL-2.1 oder später, Unity MIT. Alle sind mit GPL-3.0 vereinbar. Unity wird nur in den Tests verwendet. Compiler und Ladewerkzeug stehen unter GPL, werden aber nicht Teil der Firmware.
 - **Nicht gewählt:** ESP-IDF ohne Arduino-Kern, Arduino-IDE.
+
+## E21 Öffentliches Repository auf GitHub
+
+- **Status:** entschieden (28.11.2026)
+- **Entscheidung:** Das Projekt liegt öffentlich unter <https://github.com/dennismarcbusch/Postenfuchs>.
+- **Folge:** Alles im Repository ist öffentlich lesbar. Namen von Schülerinnen und Schülern, Läuferlisten und Ergebnisse gehören nicht hinein.
