@@ -1,0 +1,15 @@
+# PlatformIO-Buildordner (groß und rechnerspezifisch)
+.pio/
+
+# Editor-Dateien, die PlatformIO erzeugt
+.vscode/
+
+# Lokale Einstellungen von Claude Code
+.claude/settings.local.json
+
+# Python-Zwischendateien
+__pycache__/
+*.pyc
+
+# Blender-Sicherungskopien
+*.blend1
