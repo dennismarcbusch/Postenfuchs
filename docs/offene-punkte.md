@@ -6,7 +6,7 @@ Bereits entschieden und hier gestrichen: Stempelgröße und Chip-Typ (E14), Stro
 
 ## Vor M0
 
-Keine offenen Punkte mehr. Beim Anlegen der Lizenzdateien ist noch zu klären, ob die Firmware unter GPL „nur Version 3“ oder „Version 3 oder später“ steht (siehe E16).
+Keine offenen Punkte mehr.
 
 ## Vor M1
 

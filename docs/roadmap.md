@@ -10,6 +10,8 @@ Jeder Meilenstein hat ein Abnahmekriterium. Die Reihenfolge von M1 und M2 ist fr
 
 **Abnahme:** Ein leeres Programm lässt sich bauen und auf das Board laden.
 
+**Stand 28.11.2026:** Das leere Programm baut für den XIAO ESP32-C3, der Platzhalter-Test läuft auf dem PC. Das Laden auf das Board steht aus, bis ein XIAO da ist.
+
 ## M1 Steckbrett-Prototyp
 
 - Pinzuordnung gegen das Pinout des Boards festlegen.

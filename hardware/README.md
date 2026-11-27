@@ -1,6 +1,12 @@
 # Hardware-Unterlagen
 
-Noch leer. Vorgesehene Inhalte:
+Lizenz: CERN-OHL-S, Version 2, siehe `LICENSE`.
+
+Vorhanden:
+
+- `gehaeuse/konzept/`: Blender-Szene für die Konzeptbilder in `../docs/bilder/`. Keine Konstruktion.
+
+Vorgesehene Inhalte:
 
 - `verdrahtung/`: Verdrahtungsliste mit Lochpositionen, einzige Quelle für Anleitung, Lehre und Maske (ab M1)
 - `lehre/`: parametrische Druckdatei der Ablänglehre (ab M7)

@@ -4,9 +4,10 @@ Offenes, eigenständiges Postensystem für Orientierungslauf (OL) im Schulsport,
 
 ## Stand
 
-- Planung abgeschlossen (Gespräch vom 26. und 27.11.2026). Noch keine Hardware gebaut, noch kein Code.
+- Planung abgeschlossen (Gespräch vom 26. und 27.11.2026). Noch keine Hardware gebaut.
+- M0 steht bis auf das Laden auf das Board (28.11.2026): Git, Lizenzdateien, PlatformIO-Projekt in `firmware/`. Das leere Programm baut, der Platzhalter-Test läuft auf dem PC.
 - Die offenen Punkte vor M0 und M1 sind seit dem 27.11.2026 geklärt (E15 bis E19 in `docs/entscheidungen.md`). Offen bleibt die Messung der Diode in M1.
-- Nächster Schritt: Meilensteine M0 und M1 in `docs/roadmap.md`.
+- Nächster Schritt: Bauteile bestellen (Liste in `START.md`), dann M1 in `docs/roadmap.md`. M2 geht schon ohne Hardware.
 - Alle Zahlen zu Größe, Kosten, Laufzeit und Stempelzeit sind Schätzungen, solange sie nicht in `docs/messungen.md` stehen.
 
 ## Das System in Kürze
@@ -61,6 +62,10 @@ Nicht ohne Rückfrage ändern. Begründungen und verworfene Alternativen stehen 
 | `docs/recherche.md` | Rechercheergebnisse mit Quellen |
 | `docs/spaeter-handgeraet-und-qr.md` | Kontext zu den späteren Projekten |
 | `docs/glossar.md` | OL-Begriffe |
+| `docs/bilder/` | Konzeptbilder der Station (Rendering, keine Konstruktion) |
+| `LICENSE.md` | Übersicht der Lizenzen für Firmware, Hardware-Unterlagen und Dokumentation |
+| `firmware/README.md` | Einrichten, Befehle und Aufbau des Firmware-Projekts |
+| `hardware/gehaeuse/konzept/` | Blender-Skript und Beschriftung für die Konzeptbilder |
 
 ## Arbeitsweise
 
@@ -76,4 +81,20 @@ Nicht ohne Rückfrage ändern. Begründungen und verworfene Alternativen stehen 
 
 ## Befehle
 
-Noch nicht festgelegt. Vorgesehen ist PlatformIO. Befehle für Bauen, Flashen und Testen hier eintragen, sobald M0 steht.
+Werkzeugkette: PlatformIO Core (E20), installiert mit `pipx install platformio`. Alle Befehle im Ordner `firmware/` ausführen.
+
+| Zweck | Befehl |
+| --- | --- |
+| Firmware für den XIAO bauen | `pio run` |
+| Auf das Board laden (USB) | `pio run -t upload` |
+| Serielle Ausgabe ansehen | `pio device monitor` |
+| Tests der Kernlogik auf dem PC | `pio test -e native` |
+
+Der erste Bau lädt Compiler und Arduino-Kern nach und dauert einige Minuten.
+
+Konzeptbilder der Station neu rendern (Blender und Pillow nötig), im Ordner `hardware/gehaeuse/konzept/`:
+
+```bash
+blender -b -P station_konzept.py -- hero /tmp/hero.png 192
+python3 beschriftung.py hero /tmp/hero.png ../../../docs/bilder/station-konzept.png
+```

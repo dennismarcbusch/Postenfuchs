@@ -119,7 +119,7 @@ Jeder Eintrag nennt die Entscheidung, den Grund und die verworfenen Alternativen
 - **Grund:** Ableitungen bleiben offen. Die Auswahl an Bibliotheken ist am größten, weil auch GPL- und LGPL-Code eingebunden werden darf.
 - **Folge:** Fremde Bibliotheken müssen mit GPL-3.0 vereinbar sein. Die Lizenzprüfung je Bibliothek bleibt Pflicht. E02 gilt unverändert: kein Code und kein Format aus Sportiduino, auch wenn die Lizenz dieselbe ist.
 - **Verworfen:** freizügige Lizenzen (MIT, CERN-OHL-P, CC BY 4.0), schwaches Copyleft (MPL-2.0, CERN-OHL-W).
-- **Offen:** GPL „nur Version 3“ oder „Version 3 oder später“. Wird mit dem Anlegen der Lizenzdateien in M0 geklärt.
+- **Geklärt (28.11.2026):** Die Firmware steht unter GPL „Version 3 oder später“ (GPL-3.0-or-later). Die Lizenztexte liegen in `firmware/LICENSE`, `hardware/LICENSE` und `docs/LICENSE`, die Übersicht in `LICENSE.md`.
 
 ## E17 Sprache im Code
 
@@ -144,3 +144,12 @@ Jeder Eintrag nennt die Entscheidung, den Grund und die verworfenen Alternativen
 - **Grund:** Schnelle Lieferung, Rechnung für die Schule, dauerhaft nachkaufbar. Für die Nachbaubarkeit zählt die Verfügbarkeit mehr als der niedrigste Preis.
 - **Folge:** Mit dem Board von Reichelt und den übrigen Teilen von Berrybase liegt die Materialschätzung bei etwa 23 bis 24 € je Station (Preise vom 27.11.2026, siehe `hardware.md` und `recherche.md`). Allein von Reichelt wären es 29 bis 30 €, weil Leser und Uhr dort teurer sind. Das Kostenziel von 25 € (E13) ist damit erreichbar und bleibt offen, bis die Kosten für Gehäuse und Kleinteile feststehen.
 - **Verworfen:** Direktimport, auch als Teil eines gemischten Bezugs.
+
+## E20 Werkzeugkette: PlatformIO mit Arduino-Kern
+
+- **Status:** entschieden (28.11.2026, mit der Freigabe des Plans für M0)
+- **Entscheidung:** Gebaut, geladen und getestet wird mit PlatformIO Core. Die Firmware nutzt den Arduino-Kern für ESP32. Die Tests der Kernlogik laufen mit Unity auf dem PC.
+- **Versionen:** PlatformIO Core 6.2.0, Plattform `espressif32` 8.0.0 (in `platformio.ini` festgeschrieben), Arduino-Kern 3.3.12, Unity 2.6.1.
+- **Grund:** Ein Werkzeug für Bauen, Laden und Testen. Der XIAO ESP32-C3 wird als Board `seeed_xiao_esp32c3` unterstützt.
+- **Lizenzprüfung:** Nach den Angaben in den Paketen vom 28.11.2026: PlatformIO Core und die Plattform Apache-2.0, Arduino-Kern LGPL-2.1 oder später, Unity MIT. Alle sind mit GPL-3.0 vereinbar. Unity wird nur in den Tests verwendet. Compiler und Ladewerkzeug stehen unter GPL, werden aber nicht Teil der Firmware.
+- **Nicht gewählt:** ESP-IDF ohne Arduino-Kern, Arduino-IDE.
