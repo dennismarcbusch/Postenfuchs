@@ -15,7 +15,7 @@ Alle Preise sind Schätzungen aus der Planung (November 2026). Wo ein Händlerpr
 | Batteriehalter 4 × AA mit Schalter, Diode | ca. 1,50 € | Halter mit Schalter und Anschlusskabel 1,50 € bei Berrybase, Dioden 0,03 bis 0,05 € bei Reichelt. Diodentyp nach der Messung in M1 |
 | Schaltdraht, Kabel zum Leser | 1 € | Massivdraht, isoliert. Bei Berrybase 0,5 mm, 10 m für 1,90 € |
 | Gehäuse (PETG oder ASA, etwa 100 g), Schrauben, Dichtung | 3–4 € | |
-| **Summe** | **ca. 23–24 €** | Board von Reichelt, Rest von Berrybase, ohne Versand und Batterien. Allein von Reichelt wären es 29–30 €. Ziel: höchstens 25 €, siehe Punkt 14 in `offene-punkte.md` |
+| **Summe** | **ca. 23–24 €** | Board von Reichelt, Rest von Berrybase, ohne Versand und Batterien. Allein von Reichelt wären es 29–30 €. Ziel: höchstens 25 € (E13) |
 
 Dazu je Läufer ein NTAG215-Chip für unter 1 €.
 

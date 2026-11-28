@@ -90,9 +90,9 @@ Jeder Eintrag nennt die Entscheidung, den Grund und die verworfenen Alternativen
 
 ## E13 Kostenziel
 
-- **Status:** Vorschlag
+- **Status:** entschieden (28.11.2026)
 - **Entscheidung:** höchstens 25 € Material je Station, ohne Batterien.
-- **Stand 27.11.2026:** Mit Board und Bezugsquelle aus E18 und E19 liegt die Schätzung bei etwa 23 bis 24 €. Das Ziel ist noch nicht bestätigt, siehe `offene-punkte.md`.
+- **Stand 28.11.2026:** Mit Board und Bezugsquelle aus E18 und E19 liegt die Schätzung bei etwa 23 bis 24 €. Davon sind 5 bis 6 € für Gehäuse, Draht und Kleinteile noch nicht mit Händlerpreisen belegt.
 
 ## E14 Stempel mit 8 Byte und Prüfsumme, NTAG215 als Pflicht
 
@@ -102,7 +102,7 @@ Jeder Eintrag nennt die Entscheidung, den Grund und die verworfenen Alternativen
 - **Folge:** 61 Stempel je Lauf auf NTAG215. NTAG213 fasst in diesem Format nur 16 Stempel und entfällt.
 - **Nebeneffekt:** Jeder Stempel trägt die volle Uhrzeit, die Zeitbasis im Kopf entfällt. Ein Byte bleibt für eine feinere Zeitauflösung frei.
 - **Verworfen:** Stempel mit 4 Byte ohne Prüfsumme (33 Stempel auf NTAG213).
-- **Details:** `tag-format.md`, Entwurf v0.2.
+- **Details:** `tag-format.md`, inzwischen Entwurf v0.3 (E23).
 
 ## E15 Projektname „Postenfuchs“
 
@@ -142,7 +142,7 @@ Jeder Eintrag nennt die Entscheidung, den Grund und die verworfenen Alternativen
 - **Status:** entschieden (27.11.2026)
 - **Entscheidung:** Die Bauteile kommen von deutschen Händlern. Eine Bestellung darf auf mehrere Shops verteilt werden.
 - **Grund:** Schnelle Lieferung, Rechnung für die Schule, dauerhaft nachkaufbar. Für die Nachbaubarkeit zählt die Verfügbarkeit mehr als der niedrigste Preis.
-- **Folge:** Mit dem Board von Reichelt und den übrigen Teilen von Berrybase liegt die Materialschätzung bei etwa 23 bis 24 € je Station (Preise vom 27.11.2026, siehe `hardware.md` und `recherche.md`). Allein von Reichelt wären es 29 bis 30 €, weil Leser und Uhr dort teurer sind. Das Kostenziel von 25 € (E13) ist damit erreichbar und bleibt offen, bis die Kosten für Gehäuse und Kleinteile feststehen.
+- **Folge:** Mit dem Board von Reichelt und den übrigen Teilen von Berrybase liegt die Materialschätzung bei etwa 23 bis 24 € je Station (Preise vom 27.11.2026, siehe `hardware.md` und `recherche.md`). Allein von Reichelt wären es 29 bis 30 €, weil Leser und Uhr dort teurer sind. Das Kostenziel von 25 € ist damit erreichbar und seit dem 28.11.2026 bestätigt (E13).
 - **Verworfen:** Direktimport, auch als Teil eines gemischten Bezugs.
 
 ## E20 Werkzeugkette: PlatformIO mit Arduino-Kern
@@ -159,3 +159,23 @@ Jeder Eintrag nennt die Entscheidung, den Grund und die verworfenen Alternativen
 - **Status:** entschieden (28.11.2026)
 - **Entscheidung:** Das Projekt liegt öffentlich unter <https://github.com/dennismarcbusch/Postenfuchs>.
 - **Folge:** Alles im Repository ist öffentlich lesbar. Namen von Schülerinnen und Schülern, Läuferlisten und Ergebnisse gehören nicht hinein.
+
+## E22 Löschen und Prüfen als eigene Rollen
+
+- **Status:** entschieden (28.11.2026)
+- **Entscheidung:** Löschen und Prüfen sind eigene Rollen wie im Wettkampf. Jede Station kann sie übernehmen, weil alle dieselbe Firmware haben (feste Entscheidung 7 in `CLAUDE.md`, Rollenliste in `anforderungen.md`).
+- **Grund:** Der Ablauf bleibt nah an der Wettkampfpraxis.
+- **Folge:** Die Startstation löscht und prüft nicht. Für einen Lauf wie im Wettkampf werden zwei Stationen zusätzlich gebraucht.
+- **Verworfen:** Löschen und Prüfen als Aufgabe der Startstation.
+
+## E23 Tag-Format: Kennung, Codes und Prüfsumme
+
+- **Status:** entschieden (28.11.2026)
+- **Entscheidung:**
+  - Kennung: die Byte 0x50 und 0x46, als Text „PF“.
+  - Codes: 2 für Prüfen, 3 für Start, 4 für Ziel. Löschen schreibt keinen Stempel.
+  - Prüfsummenverfahren: CRC-16/CCITT-FALSE.
+  - Die Seriennummer des Chips geht in die Prüfsummen von Kopf und Stempel ein.
+- **Grund:** „PF“ ist im Speicherabbild sofort erkennbar und nicht mit einem leeren NDEF-Chip ab Werk zu verwechseln. Mit der Seriennummer in der Prüfsumme lassen sich Kopf und Stempel nicht einfach auf einen anderen Chip kopieren.
+- **Folge:** Das Tag-Format steht jetzt als Entwurf v0.3 in `tag-format.md`, die Formatversion auf dem Chip ist 3. Ein Ersatzchip braucht einen neu geschriebenen Kopf. Die Auswertung braucht zum Prüfen die Seriennummer des Chips.
+- **Verworfen:** Kennung „OL“, Seriennummer nur in der Prüfsumme der Stempel, Prüfsummen ohne Seriennummer.

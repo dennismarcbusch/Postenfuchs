@@ -24,9 +24,7 @@ Falls der Projektordner per Nextcloud zwischen zwei Rechnern synchronisiert wird
 
 ## Vor der ersten Sitzung entscheiden
 
-Projektname, Lizenzen und Board sind seit dem 27.11.2026 entschieden (E15, E16 und E18 in `docs/entscheidungen.md`). Offen ist noch:
-
-1. Löschen und Prüfen als eigene Stationen oder Aufgabe der Startstation (vor M2, siehe `docs/offene-punkte.md`)
+Projektname, Lizenzen und Board sind seit dem 27.11.2026 entschieden (E15, E16 und E18 in `docs/entscheidungen.md`). Seit dem 28.11.2026 sind Löschen und Prüfen eigene Rollen (E22), und Kennung, Codes und Prüfsumme des Tag-Formats stehen fest (E23). Vor M1 und M2 ist damit nichts mehr offen.
 
 ## Erster Prompt
 

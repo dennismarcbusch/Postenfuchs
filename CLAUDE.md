@@ -7,6 +7,7 @@ Offenes, eigenständiges Postensystem für Orientierungslauf (OL) im Schulsport,
 - Planung abgeschlossen (Gespräch vom 26. und 27.11.2026). Noch keine Hardware gebaut.
 - M0 steht bis auf das Laden auf das Board (28.11.2026): Git, Lizenzdateien, PlatformIO-Projekt in `firmware/`. Das leere Programm baut, der Platzhalter-Test läuft auf dem PC.
 - Die offenen Punkte vor M0 und M1 sind seit dem 27.11.2026 geklärt (E15 bis E19 in `docs/entscheidungen.md`). Offen bleibt die Messung der Diode in M1.
+- Die offenen Punkte vor M2 sind seit dem 28.11.2026 geklärt (E22 und E23), das Tag-Format steht als Entwurf v0.3.
 - Nächster Schritt: Bauteile bestellen (Liste in `START.md`), dann M1 in `docs/roadmap.md`. M2 geht schon ohne Hardware.
 - Alle Zahlen zu Größe, Kosten, Laufzeit und Stempelzeit sind Schätzungen, solange sie nicht in `docs/messungen.md` stehen.
 
@@ -39,6 +40,9 @@ Nicht ohne Rückfrage ändern. Begründungen und verworfene Alternativen stehen 
 14. Lizenzen: Firmware GPL-3.0, Hardware-Unterlagen CERN-OHL-S (Version 2), Anleitung und Dokumentation CC BY-SA 4.0.
 15. Bauteile von deutschen Händlern, bei Bedarf von mehreren Shops.
 16. Öffentliches Repository: <https://github.com/dennismarcbusch/Postenfuchs>. Keine Namen, Läuferlisten oder Ergebnisse von Schülerinnen und Schülern einchecken.
+17. Löschen und Prüfen sind eigene Rollen wie im Wettkampf. Die Startstation löscht und prüft nicht.
+18. Tag-Format: Kennung „PF“, Prüfsumme CRC-16/CCITT-FALSE, die Seriennummer des Chips geht in die Prüfsummen von Kopf und Stempel ein.
+19. Kostenziel: höchstens 25 € Material je Station, ohne Batterien.
 
 ## Nicht-Ziele
 
@@ -55,7 +59,7 @@ Nicht ohne Rückfrage ändern. Begründungen und verworfene Alternativen stehen 
 | `docs/anforderungen.md` | Anforderungen an Station, Läufer-Tag, Firmware und Auswertung |
 | `docs/entscheidungen.md` | Entscheidungen mit Begründung und verworfenen Alternativen |
 | `docs/hardware.md` | Bauteile, Schätzpreise, Aufbau, Stromversorgung, Gehäuse, Druckhilfen |
-| `docs/tag-format.md` | Entwurf des Tag-Formats (v0.2, noch nicht am Chip erprobt) |
+| `docs/tag-format.md` | Entwurf des Tag-Formats (v0.3, noch nicht am Chip erprobt) |
 | `docs/firmware-architektur.md` | Module, Zustände, Werkzeuge, Tests |
 | `docs/roadmap.md` | Meilensteine mit Abnahmekriterien |
 | `docs/offene-punkte.md` | Offene Entscheidungen mit Empfehlung |

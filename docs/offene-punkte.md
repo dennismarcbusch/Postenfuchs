@@ -2,7 +2,7 @@
 
 Jeder Punkt nennt, ab welchem Meilenstein er entschieden sein muss, und die Empfehlung aus der Planung. Entscheidungen wandern nach `entscheidungen.md`.
 
-Bereits entschieden und hier gestrichen: Stempelgröße und Chip-Typ (E14), Stromversorgung mit 4 × AA (E09), Projektname (E15), Lizenzen (E16), Sprache im Code (E17), ESP32-C3-Board (E18), Bezugsquellen (E19). Die Nummern der übrigen Punkte bleiben unverändert.
+Bereits entschieden und hier gestrichen: Stempelgröße und Chip-Typ (E14), Stromversorgung mit 4 × AA (E09), Projektname (E15), Lizenzen (E16), Sprache im Code (E17), ESP32-C3-Board (E18), Bezugsquellen (E19), Kostenziel (E13), Löschen und Prüfen (E22), Kennung, Codes und Prüfsumme (E23). Die Nummern der übrigen Punkte bleiben unverändert.
 
 ## Vor M0
 
@@ -14,8 +14,7 @@ Keine offenen Punkte mehr.
 
 ## Vor M2
 
-7. **Löschen und Prüfen.** Eigene Stationen wie im Wettkampf oder Aufgabe der Startstation. Im Anforderungsdokument als Frage hinterlegt.
-8. **Kennung, Codes und Prüfsumme.** Werte für die zwei Kennungsbyte und die Sondercodes festlegen, Prüfsummenverfahren bestätigen. Soll die Seriennummer des Chips in die Prüfsumme eingehen?
+Keine offenen Punkte mehr. Die übrigen Fragen zum Format stehen in `tag-format.md` und hängen an Messungen am Chip.
 
 ## Vor M4
 
@@ -27,7 +26,6 @@ Keine offenen Punkte mehr.
 11. **Verbindung zwischen Platine und Leser.** Gelötetes Kabel oder gesicherte Steckverbindung.
 12. **Bauform des Fingerchips.** Gedruckter Halter mit eingelegtem Chip, Befestigung am Finger.
 13. **Gehäuseform und Befestigung am Postenschirm.**
-14. **Kostenziel.** 25 € je Station bestätigen. Mit dem Board von Reichelt und dem Rest von Berrybase liegt die Schätzung bei etwa 23 bis 24 € (Preise vom 27.11.2026, siehe E19 und `hardware.md`). Darin stecken noch geschätzte 5 bis 6 € für Gehäuse, Draht und Kleinteile.
 
 ## Später
 
