@@ -76,11 +76,12 @@ Jeder Eintrag nennt die Entscheidung, den Grund und die verworfenen Alternativen
 - **Entscheidung:** Auslesestation mit eigenem WLAN und Weboberfläche. Export als CSV und IOF-XML.
 - **Grund:** keine Installation auf Schulrechnern. IOF-XML ist das Austauschformat der Wettkampfsoftware, Ergebnisse lassen sich in vorhandenen Werkzeugen weiterverwenden.
 
-## E11 Vorsorge für Handgerät und QR
+## E11 Vorsorge für das Handgerät
 
 - **Status:** entschieden (27.11.2026)
 - **Entscheidung:** Nur drei Festlegungen: gemeinsames Tag-Format mit Typ-Feld, quellenunabhängige Auswertung, feste Postennummern.
 - **Grund:** Mehr Vorsorge würde die Station unnötig kompliziert machen.
+- **Geändert (29.11.2026):** Die Vorsorge galt ursprünglich auch der QR-Option. Diese entfällt (E24), die drei Festlegungen bleiben.
 
 ## E12 Funk nur als Zusatz
 
@@ -179,3 +180,10 @@ Jeder Eintrag nennt die Entscheidung, den Grund und die verworfenen Alternativen
 - **Grund:** „PF“ ist im Speicherabbild sofort erkennbar und nicht mit einem leeren NDEF-Chip ab Werk zu verwechseln. Mit der Seriennummer in der Prüfsumme lassen sich Kopf und Stempel nicht einfach auf einen anderen Chip kopieren.
 - **Folge:** Das Tag-Format steht jetzt als Entwurf v0.3 in `tag-format.md`, die Formatversion auf dem Chip ist 3. Ein Ersatzchip braucht einen neu geschriebenen Kopf. Die Auswertung braucht zum Prüfen die Seriennummer des Chips.
 - **Verworfen:** Kennung „OL“, Seriennummer nur in der Prüfsumme der Stempel, Prüfsummen ohne Seriennummer.
+
+## E24 QR-Option entfällt
+
+- **Status:** entschieden (29.11.2026)
+- **Entscheidung:** Die QR-Option fürs Handy entfällt für Postenfuchs. Sie wird auch nicht mehr als späteres Projekt geführt. Das Handgerät bleibt ein späteres, getrenntes Projekt (E01).
+- **Grund:** nicht festgehalten. Die Planung nannte für den Schulbetrieb drei Nachteile: QR-Codes lassen sich fotografieren und weitergeben, private Handys hat nicht jeder dabei, und eine App wirft Fragen zum Datenschutz auf.
+- **Folge:** Die Vorsorge aus E11 gilt nur noch dem Handgerät. Das Tag-Format ändert sich nicht. Aus `spaeter-handgeraet-und-qr.md` wird `spaeter-handgeraet.md`.

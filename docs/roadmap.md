@@ -88,4 +88,4 @@ Jeder Meilenstein hat ein Abnahmekriterium. Die Reihenfolge von M1 und M2 ist fr
 ## Danach
 
 - Serie von 15 bis 20 Stationen
-- Handgerät und QR-Option als eigene Projekte, siehe `spaeter-handgeraet-und-qr.md`
+- Handgerät als eigenes Projekt, siehe `spaeter-handgeraet.md`

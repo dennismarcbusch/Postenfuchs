@@ -98,7 +98,7 @@ Abgerufen über die Shop-Suche, inklusive Mehrwertsteuer, ohne Versand.
 
 - ESP Web Tools nutzt Web Serial. Das läuft praktisch nur in Chrome und Edge, die Seite braucht https. <https://github.com/witnessmenow/ESP-Web-Tools-Tutorial>
 
-## QR-Codes und Handy (für später)
+## QR-Codes und Handy (nicht weiterverfolgt, E24)
 
 - **iOrienteering:** kostenlose App für iPhone und Android, QR-Codes als Posten, arbeitet unterwegs ohne Netz. <https://scottish-orienteering.org/?p=218>
 - **Oriento:** quelloffene, selbst hostbare Web-App mit QR-Posten. <https://athamour1.github.io/oriento/>

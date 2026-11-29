@@ -25,7 +25,7 @@ Offenes, eigenständiges Postensystem für Orientierungslauf (OL) im Schulsport,
 Nicht ohne Rückfrage ändern. Begründungen und verworfene Alternativen stehen in `docs/entscheidungen.md`.
 
 1. Eigenständiges Projekt: eigenes Tag-Format, eigene Firmware, eigene Auswertung. Kein Code und kein Format aus Sportiduino oder SportIdent.
-2. Zuerst nur die Station. Handgerät und QR-Option fürs Handy sind spätere, getrennte Projekte.
+2. Zuerst nur die Station. Das Handgerät ist ein späteres, getrenntes Projekt. Die QR-Option fürs Handy entfällt (E24).
 3. Nachbau-Niveau: technikaffine Lehrkraft oder Schüler-AG, wenig Löten, keine eigens entworfene Platine, nur handelsübliche Module.
 4. Aufbau auf lötbarer Platine im Breadboard-Raster, vorher identischer Steckbrett-Aufbau.
 5. Drahtbrücken aus Schaltdraht von der Rolle, abgelängt und gebogen mit einer 3D-gedruckten Lehre.
@@ -33,7 +33,7 @@ Nicht ohne Rückfrage ändern. Begründungen und verworfene Alternativen stehen 
 7. Eine Firmware für alle Rollen. Rolle und Postennummer werden eingestellt, nicht programmiert.
 8. Firmware-Installation per Browser, ohne Entwicklungsumgebung.
 9. Export als CSV und IOF-XML.
-10. Vorsorge für Handgerät und QR beschränkt sich auf drei Punkte: Typ-Feld im Tag-Format, quellenunabhängige Auswertung, feste Postennummern.
+10. Vorsorge für das Handgerät beschränkt sich auf drei Punkte: Typ-Feld im Tag-Format, quellenunabhängige Auswertung, feste Postennummern.
 11. Ein Stempel belegt 8 Byte und trägt eine Prüfsumme. NTAG215 ist der einzige unterstützte Läufer-Chip.
 12. Stromversorgung mit 4 × AA über eine Diode am 5-V-Eingang.
 13. Projektname „Postenfuchs“.
@@ -65,7 +65,7 @@ Nicht ohne Rückfrage ändern. Begründungen und verworfene Alternativen stehen 
 | `docs/offene-punkte.md` | Offene Entscheidungen mit Empfehlung |
 | `docs/messungen.md` | Messwerte vom echten Aufbau (noch leer) |
 | `docs/recherche.md` | Rechercheergebnisse mit Quellen |
-| `docs/spaeter-handgeraet-und-qr.md` | Kontext zu den späteren Projekten |
+| `docs/spaeter-handgeraet.md` | Kontext zum späteren Handgerät |
 | `docs/glossar.md` | OL-Begriffe |
 | `docs/bilder/` | Konzeptbilder der Station (Rendering, keine Konstruktion) |
 | `LICENSE.md` | Übersicht der Lizenzen für Firmware, Hardware-Unterlagen und Dokumentation |

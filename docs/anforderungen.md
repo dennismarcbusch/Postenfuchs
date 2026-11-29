@@ -97,13 +97,13 @@ Eine Auslesestation zeigt die Ergebnisse in einer Weboberfläche im Browser, ohn
 - **Datenmodell:** Listen aus Läufer, Postennummer und Zeit, unabhängig von der Quelle.
 - **Datenschutz:** Chips tragen nur Nummern, die Zuordnung zu Namen bleibt lokal, keine Cloud und keine Konten.
 
-## Vorsorge für Handgerät und QR
+## Vorsorge für das Handgerät
 
 Drei Festlegungen gelten schon jetzt, mehr Vorsorge gibt es bewusst nicht.
 
 1. Ein gemeinsames Tag-Format mit Typ-Feld. Die Station ignoriert Postenschild-Tags.
 2. Eine Auswertung, der die Quelle der Stempel egal ist.
-3. Feste Postennummern, die auf Postenschirm, Station und später auf Postenschild und QR-Code gleich sind.
+3. Feste Postennummern, die auf Postenschirm, Station und später auf dem Postenschild gleich sind.
 
 ## Offene Punkte und nächste Schritte
 
