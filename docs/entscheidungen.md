@@ -187,3 +187,12 @@ Jeder Eintrag nennt die Entscheidung, den Grund und die verworfenen Alternativen
 - **Entscheidung:** Die QR-Option fürs Handy entfällt für Postenfuchs. Sie wird auch nicht mehr als späteres Projekt geführt. Das Handgerät bleibt ein späteres, getrenntes Projekt (E01).
 - **Grund:** nicht festgehalten. Die Planung nannte für den Schulbetrieb drei Nachteile: QR-Codes lassen sich fotografieren und weitergeben, private Handys hat nicht jeder dabei, und eine App wirft Fragen zum Datenschutz auf.
 - **Folge:** Die Vorsorge aus E11 gilt nur noch dem Handgerät. Das Tag-Format ändert sich nicht. Aus `spaeter-handgeraet-und-qr.md` wird `spaeter-handgeraet.md`.
+
+## E25 Name des Handgeräts: „Postenfuchs Pfote“
+
+- **Status:** entschieden (29.11.2026)
+- **Entscheidung:** Das spätere Handgerät heißt „Postenfuchs Pfote“, kurz „Pfote“. „Postenfuchs“ bleibt der Name des ganzen Systems (E15).
+- **Grund:** Das Gerät wird ans Postenschild gehalten wie eine aufgelegte Pfote, und ein Pfotenabdruck ist ein Stempel. Der Name ist kurz, deutsch und passt zum Fuchs.
+- **Folge:** „Handgerät“ bleibt in den Dokumenten die Bezeichnung der Bauform, so wie „Station“ für das Gerät am Posten.
+- **Nicht gewählt:** „Spürnase“, „Handgerät“ ohne eigenen Namen.
+- **Offen:** Ob es im OL-Umfeld schon ein Produkt dieses Namens gibt, ist nicht geprüft.

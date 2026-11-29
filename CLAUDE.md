@@ -36,7 +36,7 @@ Nicht ohne Rückfrage ändern. Begründungen und verworfene Alternativen stehen 
 10. Vorsorge für das Handgerät beschränkt sich auf drei Punkte: Typ-Feld im Tag-Format, quellenunabhängige Auswertung, feste Postennummern.
 11. Ein Stempel belegt 8 Byte und trägt eine Prüfsumme. NTAG215 ist der einzige unterstützte Läufer-Chip.
 12. Stromversorgung mit 4 × AA über eine Diode am 5-V-Eingang.
-13. Projektname „Postenfuchs“.
+13. Projektname „Postenfuchs“. Das spätere Handgerät heißt „Postenfuchs Pfote“ (E25).
 14. Lizenzen: Firmware GPL-3.0, Hardware-Unterlagen CERN-OHL-S (Version 2), Anleitung und Dokumentation CC BY-SA 4.0.
 15. Bauteile von deutschen Händlern, bei Bedarf von mehreren Shops.
 16. Öffentliches Repository: <https://github.com/dennismarcbusch/Postenfuchs>. Keine Namen, Läuferlisten oder Ergebnisse von Schülerinnen und Schülern einchecken.

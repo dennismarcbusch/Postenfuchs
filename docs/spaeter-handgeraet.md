@@ -1,6 +1,6 @@
 # Später: Handgerät
 
-Diese Datei hält den Stand der Planung zum späteren Handgerät fest. Sie gehört nicht zum Umfang der Station. Alle Zahlen sind Schätzungen.
+Diese Datei hält den Stand der Planung zum späteren Handgerät fest. Es heißt „Postenfuchs Pfote“ (E25 in `entscheidungen.md`). Die Datei gehört nicht zum Umfang der Station. Alle Zahlen sind Schätzungen.
 
 ## Wofür
 

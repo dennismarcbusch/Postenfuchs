@@ -19,6 +19,7 @@
 | Bahn | festgelegte Folge von Posten für einen Lauf |
 | Lehrer-Tag | Chip, mit dem eine Station eingestellt wird |
 | Postenschild | passives Schild mit NFC-Chip für feste Postennetze (späteres Projekt) |
+| Handgerät, Pfote | Lesegerät, das der Läufer trägt und ans Postenschild hält. Es heißt „Postenfuchs Pfote“ (späteres Projekt) |
 | Sicherungsprotokoll | Liste aus Chip-Nummer und Zeit im Speicher der Station |
 | SI, SportIdent | verbreitetes kommerzielles Stempelsystem im Wettkampf |
 | IOF-XML | Austauschformat des Weltverbands für Ergebnisse und Zwischenzeiten |
