@@ -98,6 +98,20 @@ Abgerufen über die Shop-Suche, inklusive Mehrwertsteuer, ohne Versand.
 
 - ESP Web Tools nutzt Web Serial. Das läuft praktisch nur in Chrome und Edge, die Seite braucht https. <https://github.com/witnessmenow/ESP-Web-Tools-Tutorial>
 
+## NTAG21x-Datenblatt (geprüft am 29.11.2026)
+
+Quelle: NXP, „NTAG213/215/216“, Product data sheet, Rev. 3.2 vom 2.6.2015. <https://www.nxp.com/docs/en/data-sheet/NTAG213_215_216.pdf>
+
+- **Seiten:** 4 Byte je Seite. NTAG213 hat 45 Seiten, NTAG215 135, NTAG216 231 (Abschnitt 8.5).
+- **Nutzspeicher:** Seiten 4 bis 39 (NTAG213), 4 bis 129 (NTAG215), 4 bis 225 (NTAG216) (Abschnitt 8.5.5). Das bestätigt die Tabelle in `tag-format.md`.
+- **Hinter dem Nutzspeicher des NTAG215:** Seite 130 dynamische Sperrbytes, 131 und 132 Konfiguration, 133 Passwort, 134 PACK.
+- **Seriennummer:** 7 Byte auf Seite 0 (Byte 0 bis 2) und Seite 1 (Byte 0 bis 3). Byte 3 der Seite 0 ist das Prüfbyte BCC0, Byte 0 der Seite 2 das Prüfbyte BCC1 (Abschnitt 8.5.1).
+- **Auslieferungszustand NTAG215:** Seite 3 `E1 10 3E 00`, Seite 4 `03 00 FE 00`, Seite 5 Nullen (Tabelle 6). Das ist die leere NDEF-Nachricht aus der offenen Frage 5 in `tag-format.md`.
+- **Befehle:** WRITE schreibt 4 Byte in genau eine Seite (Abschnitt 10.4). FAST_READ liefert alle Seiten von einer Start- bis zu einer Endseite (Abschnitt 10.3).
+- **Chip-Typ erkennen:** GET_VERSION liefert 8 Byte, Byte 6 nennt die Speichergröße: 0x0F beim NTAG213, 0x11 beim NTAG215, 0x13 beim NTAG216 (Tabelle 28). Gebraucht in M3.
+- **Abreißschutz:** Das Datenblatt nennt ihn nur für den Capability Container und die Sperrbits, nicht für die Nutzseiten. Die Schreibreihenfolge und die Prüfsumme im Tag-Format bleiben deshalb nötig.
+- **Lebensdauer:** 100 000 Schreibzyklen.
+
 ## QR-Codes und Handy (nicht weiterverfolgt, E24)
 
 - **iOrienteering:** kostenlose App für iPhone und Android, QR-Codes als Posten, arbeitet unterwegs ohne Netz. <https://scottish-orienteering.org/?p=218>

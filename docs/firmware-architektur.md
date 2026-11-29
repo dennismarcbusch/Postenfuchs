@@ -13,7 +13,7 @@ Dieser Vorschlag stammt aus der Planung. Die Werkzeugkette steht seit M0 fest (E
 
 | Modul | Aufgabe | Hardwarebezug |
 | --- | --- | --- |
-| `tagformat` | Kopf und Stempel kodieren und dekodieren, erste leere Seite bestimmen | keiner |
+| `tagformat` | Kopf und Stempel kodieren und dekodieren, ersten leeren Platz bestimmen, Schreibvorgänge für einen Stempel planen | keiner |
 | `evaluation` | Auswertung: Laufzeit, Zwischenzeiten, Reihenfolgeprüfung, Fehlstempel, Export CSV und IOF-XML | keiner |
 | `nfc` | RC522 ansteuern, Seiten lesen und schreiben, Chip-Typ erkennen | RC522 |
 | `clock` | Uhr: DS3231 lesen und stellen, Zeitabgleich | DS3231 |
@@ -25,7 +25,7 @@ Dieser Vorschlag stammt aus der Planung. Die Werkzeugkette steht seit M0 fest (E
 | `web` | Eigenes WLAN und Weboberfläche der Auslesestation | WLAN |
 | `selftest` | Selbsttest: Prüfung von Leser, Uhr, Speicher und Batterie beim Einschalten | alle |
 
-Die Modulnamen sind englisch wie alle Bezeichner im Code (E17). Bisher gibt es nur `version` mit Name und Version der Firmware.
+Die Modulnamen sind englisch wie alle Bezeichner im Code (E17). Umgesetzt sind bisher `version` (Name und Version der Firmware) und `tagformat` (seit M2, mit Tests auf dem PC).
 
 ## Ablauf in der Rolle „Posten“
 

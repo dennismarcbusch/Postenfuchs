@@ -1,6 +1,6 @@
 # Tag-Format (Entwurf v0.3)
 
-Dieser Entwurf stammt aus der Planung und ist noch nicht am Chip erprobt. Speicherangaben und Befehle vor der Umsetzung gegen das NXP-Datenblatt der NTAG21x-Reihe prüfen.
+Dieser Entwurf stammt aus der Planung und ist noch nicht am Chip erprobt. Seit dem 29.11.2026 ist er als Bibliothek `tagformat` umgesetzt und auf dem PC getestet (M2). Die Speicherangaben sind gegen das NXP-Datenblatt der NTAG21x-Reihe geprüft (Rev. 3.2, siehe `recherche.md`).
 
 Änderung gegenüber v0.2 (28.11.2026): Kennung „PF“ festgelegt, Prüfsummenverfahren CRC-16/CCITT-FALSE bestätigt, die Seriennummer des Chips geht in die Prüfsummen von Kopf und Stempel ein, Codes für Prüfen, Start und Ziel bestätigt (E23). Löschen und Prüfen sind eigene Rollen (E22).
 
@@ -63,6 +63,18 @@ Entschieden in E23:
 - **Seriennummer:** Die 7 Byte der Seriennummer des Chips (UID0 bis UID6, ohne Prüfbyte) gehen in beide Prüfsummen ein, vor den Nutzdaten. Kopf und Stempel sind damit an den Chip gebunden. Byte für Byte auf einen anderen Chip kopiert, sind sie ungültig.
 - **Folge:** Ein Ersatzchip braucht einen neu geschriebenen Kopf. Die Auswertung braucht zum Prüfen die Seriennummer des ausgelesenen Chips.
 
+## Beispiele
+
+Zum Prüfen einer eigenen Umsetzung. Die Bytes sind unabhängig von der Firmware berechnet und stehen auch in den Tests. Seriennummer des Beispiel-Chips: `04 5A 3C 92 B1 6E 80`.
+
+| Inhalt | Bytes |
+| --- | --- |
+| Kopf eines Läufer-Chips mit der Nummer 123, Seiten 4 bis 7 | `50 46 03 01` `00 7B 00 00` `13 B0 00 00` `00 00 00 00` |
+| Stempel von Posten 31 am 4.5.2027 um 08:30:00 UTC (Zeit 1809419400) | `1F 6B D9 8C` `88 00 CD 4C` |
+| Stempel vom Start eine Minute vorher | `03 6B D9 8C` `4C 00 06 BB` |
+
+Auf einem Chip mit der Seriennummer `04 5A 3C 92 B1 6E 81` hätte derselbe Stempel von Posten 31 die Prüfsumme `75 2D`.
+
 ## Schreibreihenfolge
 
 Die Station schreibt zuerst die zweite Seite, dann die erste.
@@ -120,6 +132,16 @@ Kopf lesen, alle Plätze müssen leer sein.
 - Falscher Tag-Typ: ignorieren.
 - Chip zu früh weggezogen: keine Rückmeldung, siehe Schreibreihenfolge.
 - Derselbe Chip zweimal kurz hintereinander an derselben Station: kein zweiter Eintrag, aber erneute Rückmeldung.
+
+## Umsetzung in der Bibliothek
+
+Die Bibliothek `tagformat` in `firmware/lib/tagformat/` setzt diesen Entwurf um. Wo der Entwurf nichts festlegt, verhält sie sich wie unten beschrieben. Die Bytes auf dem Chip ändern sich dadurch nicht. Die Punkte sind Vorschläge aus der Umsetzung (29.11.2026) und noch nicht bestätigt.
+
+1. **Reservierte Bytes:** Sie werden als 0 geschrieben und beim Lesen nicht ausgewertet.
+2. **Reihenfolge der Prüfung im Kopf:** Kennung, Formatversion, Prüfsumme, Tag-Typ. Eine andere Formatversion wird so als unbekannte Version gemeldet, auch wenn sie die Prüfsumme anders bildet.
+3. **Reservierte Codes:** Geschrieben werden nur die Codes 2, 3, 4 und 31 bis 254. Ein gelesener Stempel mit reserviertem Code und passender Prüfsumme gilt als gültig. Was sie damit macht, entscheidet die Auswertung.
+4. **Code 0 in einem belegten Platz:** Der Eintrag ist ungültig, auch mit passender Prüfsumme.
+5. **Ende der Stempelliste:** Gelesen wird bis zum ersten leeren Platz. Dass dahinter nichts mehr steht, stellt die Rolle Prüfen sicher.
 
 ## Lehrer-Tags (Skizze)
 

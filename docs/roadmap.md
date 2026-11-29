@@ -29,6 +29,8 @@ Jeder Meilenstein hat ein Abnahmekriterium. Die Reihenfolge von M1 und M2 ist fr
 
 **Abnahme:** Die Tests decken Kopf, Stempel, vollen Chip, fremden Chip und beschädigte Einträge ab.
 
+**Stand 29.11.2026:** Die Bibliothek `tagformat` ist umgesetzt. 47 Tests laufen auf dem PC und decken Kopf, Stempel, vollen Chip, fremden Chip und beschädigte Einträge ab. Die Firmware für den XIAO baut mit der Bibliothek. Am echten Chip wird das Format erst in M3 erprobt.
+
 ## M3 Stempelvorgang
 
 - Stempel schreiben und zurücklesen.

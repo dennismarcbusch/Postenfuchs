@@ -2,7 +2,8 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //
 // Prüft nur, dass die Testkette auf dem PC läuft und die Bibliotheken
-// aus lib/ gefunden werden. Die eigentlichen Tests kommen mit M2.
+// aus lib/ gefunden werden. Die Tests des Tag-Formats stehen in
+// test_tagformat/.
 
 #include <cstring>
 

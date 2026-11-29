@@ -20,6 +20,8 @@ Keine offenen Punkte mehr. Die übrigen Fragen zum Format stehen in `tag-format.
 
 9. **Einrichtung.** Lehrer-Tags, Weboberfläche oder beides. Empfehlung: Weboberfläche zuerst, Lehrer-Tags als Komfort danach.
 10. **Rückmeldung.** Eine LED oder zweifarbig. Lautstärke des Summers im Freien.
+18. **Einrichten neuer Chips.** Wer schreibt den Kopf auf einen neuen Chip, und woher kommt die Tag-Nummer? `tag-format.md` nennt beim Löschen nur „Kopf prüfen oder neu schreiben“. Aufgefallen bei M2 (29.11.2026), noch ohne Empfehlung.
+19. **Chip-Nummer im Sicherungsprotokoll.** Die Station protokolliert laut Anforderungen „Chip-Nummer und Zeit“. Gemeint sein kann die Tag-Nummer aus dem Kopf, die Seriennummer des Chips oder beides. Aufgefallen bei M2 (29.11.2026), noch ohne Empfehlung.
 
 ## Vor M7
 

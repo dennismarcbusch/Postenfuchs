@@ -8,7 +8,8 @@ Offenes, eigenständiges Postensystem für Orientierungslauf (OL) im Schulsport,
 - M0 steht bis auf das Laden auf das Board (28.11.2026): Git, Lizenzdateien, PlatformIO-Projekt in `firmware/`. Das leere Programm baut, der Platzhalter-Test läuft auf dem PC.
 - Die offenen Punkte vor M0 und M1 sind seit dem 27.11.2026 geklärt (E15 bis E19 in `docs/entscheidungen.md`). Offen bleibt die Messung der Diode in M1.
 - Die offenen Punkte vor M2 sind seit dem 28.11.2026 geklärt (E22 und E23), das Tag-Format steht als Entwurf v0.3.
-- Nächster Schritt: Bauteile bestellen (Liste in `START.md`), dann M1 in `docs/roadmap.md`. M2 geht schon ohne Hardware.
+- M2 ist umgesetzt (29.11.2026): Bibliothek `tagformat` in `firmware/lib/tagformat/` mit 47 Tests auf dem PC. Am echten Chip wird das Format erst in M3 erprobt.
+- Nächster Schritt: M1 in `docs/roadmap.md`, sobald die Bauteile da sind (Liste in `START.md`). Danach M3.
 - Alle Zahlen zu Größe, Kosten, Laufzeit und Stempelzeit sind Schätzungen, solange sie nicht in `docs/messungen.md` stehen.
 
 ## Das System in Kürze
@@ -59,7 +60,7 @@ Nicht ohne Rückfrage ändern. Begründungen und verworfene Alternativen stehen 
 | `docs/anforderungen.md` | Anforderungen an Station, Läufer-Tag, Firmware und Auswertung |
 | `docs/entscheidungen.md` | Entscheidungen mit Begründung und verworfenen Alternativen |
 | `docs/hardware.md` | Bauteile, Schätzpreise, Aufbau, Stromversorgung, Gehäuse, Druckhilfen |
-| `docs/tag-format.md` | Entwurf des Tag-Formats (v0.3, noch nicht am Chip erprobt) |
+| `docs/tag-format.md` | Entwurf des Tag-Formats (v0.3, als Bibliothek umgesetzt, noch nicht am Chip erprobt) |
 | `docs/firmware-architektur.md` | Module, Zustände, Werkzeuge, Tests |
 | `docs/roadmap.md` | Meilensteine mit Abnahmekriterien |
 | `docs/offene-punkte.md` | Offene Entscheidungen mit Empfehlung |
