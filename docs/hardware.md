@@ -14,7 +14,7 @@ Alle Preise sind Schätzungen aus der Planung (November 2026). Wo ein Händlerpr
 | Summer, LED, Vorwiderstand | ca. 1,50 € | passives Summermodul KY-006 1,10 € bei Berrybase |
 | Batteriehalter 4 × AA mit Schalter, Diode | ca. 1,50 € | Halter mit Schalter und Anschlusskabel 1,50 € bei Berrybase, Dioden 0,03 bis 0,05 € bei Reichelt. Diodentyp nach der Messung in M1 |
 | Schaltdraht, Kabel zum Leser | 1 € | Massivdraht, isoliert. Bei Berrybase 0,5 mm, 10 m für 1,90 € |
-| Gehäuse (PETG oder ASA, etwa 100 g), Schrauben, Dichtung | 3–4 € | |
+| Gehäuse (PETG oder ASA, etwa 100 g), Schrauben, Dichtung | 3–4 € | Der Entwurf v0.1 braucht massiv gerechnet bis zu 177 g, mit Stabhalter 213 g. Die Schätzung ist damit eher zu niedrig |
 | **Summe** | **ca. 23–24 €** | Board von Reichelt, Rest von Berrybase, ohne Versand und Batterien. Allein von Reichelt wären es 29–30 €. Ziel: höchstens 25 € (E13) |
 
 Dazu je Läufer ein NTAG215-Chip für unter 1 €.
@@ -86,12 +86,16 @@ Geschätzter Lötaufwand: 60 bis 80 Lötstellen je Station, für Anfänger knapp
 
 ## Gehäuse
 
+Seit dem 29.11.2026 gibt es einen ersten druckbaren Entwurf (v0.1) in `hardware/gehaeuse/`, konstruiert mit build123d (E26). Er ist am Rechner geprüft und noch nicht gedruckt. Die Bauteilmaße darin sind Annahmen. Bilder: `bilder/gehaeuse-entwurf*.png`.
+
+Anforderungen:
+
 - PETG oder ASA, kein PLA (Sonne, Hitze)
 - ohne Stützstruktur druckbar, großzügige Toleranzen, vier Schrauben
 - regenfest, Deckel mit Dichtung
 - markiertes Stempelfeld über der Antenne, Antenne mit Abstand zu Batterien und Metall
 - Postennummer gut sichtbar
-- Befestigung für Postenschirm, Erdspieß und Zaun, direkt angeformt
+- Befestigung für Postenschirm, Erdspieß und Zaun, direkt angeformt. Entschieden sind Gurtschlitze und eine Stabaufnahme (E27). Im Entwurf v0.1 ist die Stabaufnahme ein angeschraubtes Teil, siehe Punkt 21 in `offene-punkte.md`
 - Öse zur Sicherung im öffentlichen Raum (Anforderung vom 27.11.2026):
   - Öffnung groß genug für einen breiten Kabelbinder und ein dünnes Drahtseil
   - führt durch Deckel und Boden, die Sicherung verschließt damit auch das Gehäuse

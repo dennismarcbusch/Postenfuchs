@@ -93,5 +93,5 @@ Für zwei Stationen und eine Auslesestation, aufgeteilt auf zwei Shops. Preise v
 Zusammen rund 88 € mit Versand. Dazu kommen einige LEDs mit Vorwiderständen, AA-Zellen (Alkaline und NiMH für die Messung in M1) und 3 USB-C-Datenkabel, falls nicht vorhanden.
 
 - Auf die Typangabe der Chips achten, NTAG213 ist zu klein.
-- Die Lieferbarkeit der Berrybase-Artikel ist außer beim Leser nicht geprüft.
+- Die Lieferbarkeit der Berrybase-Artikel ist außer beim Leser nicht geprüft. Das Uhrmodul DS3231 war dort am 29.11.2026 als nicht lieferbar gekennzeichnet. Reichelt führt ein kompatibles Modul für 4,60 €.
 - Die lötbare Platine (Berrybase, „Permanent PCB Breadboard mit 400 Kontakten“, 2,20 €) wird erst für M7 gebraucht, kann aber gleich mitbestellt werden.

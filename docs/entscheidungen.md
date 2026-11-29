@@ -196,3 +196,20 @@ Jeder Eintrag nennt die Entscheidung, den Grund und die verworfenen Alternativen
 - **Folge:** „Handgerät“ bleibt in den Dokumenten die Bezeichnung der Bauform, so wie „Station“ für das Gerät am Posten.
 - **Nicht gewählt:** „Spürnase“, „Handgerät“ ohne eigenen Namen.
 - **Offen:** Ob es im OL-Umfeld schon ein Produkt dieses Namens gibt, ist nicht geprüft.
+
+## E26 CAD-Werkzeug: build123d
+
+- **Status:** entschieden (29.11.2026)
+- **Entscheidung:** Druckteile werden mit build123d konstruiert, einer Python-Bibliothek auf dem CAD-Kern OpenCascade. Blender dient nur für die Bilder.
+- **Grund:** Die Maße bleiben Parameter in einem Skript, das Ergebnis sind STEP und STL. Das Skript prüft die Teile gleich mit (Durchdringungen, Druckbett, Überhänge).
+- **Folge:** Die Umgebung liegt in `hardware/.venv` und wird nicht eingecheckt, die Version steht in `hardware/requirements.txt` (build123d 0.13.0). Lizenzen: build123d Apache-2.0, OpenCascade LGPL-2.1. Beide sind nur Werkzeug, die erzeugten Dateien stehen unter CERN-OHL-S wie alle Hardware-Unterlagen (E16).
+- **Verworfen:** nur Blender (liefert kein STEP, Passungen sind mühsam), OpenSCAD (kein STEP, war nicht installiert).
+
+## E27 Befestigung: Gurtschlitze und Stabaufnahme
+
+- **Status:** entschieden (29.11.2026)
+- **Entscheidung:** Die Station bekommt Gurtschlitze für Kabelbinder oder Klettband und eine Aufnahme für einen Rundstab als Erdspieß, dazu eine Öse für den Postenschirm.
+- **Grund:** Damit sind die drei Fälle aus den Anforderungen abgedeckt: Postenschirm, Erdspieß und Zaun.
+- **Umsetzung im Entwurf v0.1:** vier Laschen mit Schlitz auf Bodenhöhe an den Längsseiten. Die Stabaufnahme ist ein eigenes Druckteil, das durch die Gurtschlitze unter den Boden geschraubt wird. Der Rundstab hat 20 mm, das Maß ist einstellbar. Einzelheiten in `hardware/gehaeuse/README.md`.
+- **Noch zu bestätigen:** Das eigene Teil weicht von „direkt angeformt“ in `hardware.md` ab, siehe Punkt 21 in `offene-punkte.md`.
+- **Verworfen:** nur Gurtschlitze, nur Stabaufnahme.

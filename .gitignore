@@ -13,3 +13,6 @@ __pycache__/
 
 # Blender-Sicherungskopien
 *.blend1
+
+# Python-Umgebung für die CAD-Skripte
+.venv/

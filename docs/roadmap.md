@@ -72,6 +72,8 @@ Jeder Meilenstein hat ein Abnahmekriterium. Die Reihenfolge von M1 und M2 ist fr
 
 **Abnahme:** Eine gelötete Station im Gehäuse übersteht einen Schultag im Freien.
 
+**Stand 29.11.2026:** Ein erster Entwurf des Gehäuses (v0.1) ist vorgezogen und liegt in `hardware/gehaeuse/`. Er ist am Rechner geprüft, aber nicht gedruckt, und rechnet mit angenommenen Bauteilmaßen. Lötfassung, Lehre, Maske und alle Tests stehen aus.
+
 ## M8 Test mit einer Klasse
 
 - Kleinserie von etwa fünf Stationen.

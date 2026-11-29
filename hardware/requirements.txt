@@ -1,0 +1,2 @@
+# Python-Pakete für die CAD-Skripte in gehaeuse/ (E26)
+build123d==0.13.0

@@ -9,6 +9,7 @@ Offenes, eigenständiges Postensystem für Orientierungslauf (OL) im Schulsport,
 - Die offenen Punkte vor M0 und M1 sind seit dem 27.11.2026 geklärt (E15 bis E19 in `docs/entscheidungen.md`). Offen bleibt die Messung der Diode in M1.
 - Die offenen Punkte vor M2 sind seit dem 28.11.2026 geklärt (E22 und E23), das Tag-Format steht als Entwurf v0.3.
 - M2 ist umgesetzt (29.11.2026): Bibliothek `tagformat` in `firmware/lib/tagformat/` mit 47 Tests auf dem PC. Am echten Chip wird das Format erst in M3 erprobt.
+- Gehäuse: Entwurf v0.1 in `hardware/gehaeuse/` (29.11.2026), mit build123d konstruiert (E26), Befestigung nach E27. Am Rechner geprüft, nicht gedruckt, Bauteilmaße sind Annahmen.
 - Nächster Schritt: M1 in `docs/roadmap.md`, sobald die Bauteile da sind (Liste in `START.md`). Danach M3.
 - Alle Zahlen zu Größe, Kosten, Laufzeit und Stempelzeit sind Schätzungen, solange sie nicht in `docs/messungen.md` stehen.
 
@@ -68,9 +69,10 @@ Nicht ohne Rückfrage ändern. Begründungen und verworfene Alternativen stehen 
 | `docs/recherche.md` | Rechercheergebnisse mit Quellen |
 | `docs/spaeter-handgeraet.md` | Kontext zum späteren Handgerät |
 | `docs/glossar.md` | OL-Begriffe |
-| `docs/bilder/` | Konzeptbilder der Station (Rendering, keine Konstruktion) |
+| `docs/bilder/` | Konzeptbilder der Station (`station-konzept*.png`, keine Konstruktion) und Bilder des Gehäuse-Entwurfs (`gehaeuse-entwurf*.png`) |
 | `LICENSE.md` | Übersicht der Lizenzen für Firmware, Hardware-Unterlagen und Dokumentation |
 | `firmware/README.md` | Einrichten, Befehle und Aufbau des Firmware-Projekts |
+| `hardware/gehaeuse/README.md` | Gehäuse-Entwurf v0.1: Aufbau, Druckteile, Annahmen, Prüfung, offene Punkte |
 | `hardware/gehaeuse/konzept/` | Blender-Skript und Beschriftung für die Konzeptbilder |
 
 ## Arbeitsweise
@@ -97,6 +99,14 @@ Werkzeugkette: PlatformIO Core (E20), installiert mit `pipx install platformio`.
 | Tests der Kernlogik auf dem PC | `pio test -e native` |
 
 Der erste Bau lädt Compiler und Arduino-Kern nach und dauert einige Minuten.
+
+Gehäuse neu erzeugen (build123d in `hardware/.venv`, E26), im Ordner `hardware/gehaeuse/`:
+
+```bash
+../.venv/bin/python export.py
+```
+
+Das schreibt `druck/*.stl`, `cad/*.step` und `pruefbericht.md` und bricht mit Fehler ab, wenn eine Prüfung scheitert. Wie die Umgebung angelegt und die Bilder gerendert werden, steht in `hardware/gehaeuse/README.md`.
 
 Konzeptbilder der Station neu rendern (Blender und Pillow nötig), im Ordner `hardware/gehaeuse/konzept/`:
 

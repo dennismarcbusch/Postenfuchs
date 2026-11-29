@@ -1,6 +1,6 @@
 # Konzeptbilder der Station
 
-Dieser Ordner enthält eine Blender-Szene, die zeigt, wie die Station aussehen könnte. Sie ist **keine Konstruktion**: Gehäuseform und Befestigung sind noch offen (Punkt 13 in `docs/offene-punkte.md`), das Gehäuse entsteht in M7.
+Dieser Ordner enthält eine Blender-Szene, die zeigt, wie die Station aussehen könnte. Sie ist **keine Konstruktion** und stammt vom 28.11.2026. Der konstruierte Entwurf v0.1 liegt seit dem 29.11.2026 eine Ebene höher in `hardware/gehaeuse/` und sieht anders aus.
 
 ## Was stimmt und was geschätzt ist
 

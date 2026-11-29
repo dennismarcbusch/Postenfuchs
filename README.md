@@ -2,11 +2,11 @@
 
 Ein offenes Postensystem für Orientierungslauf im Schulsport. Schulen sollen OL nah an der heutigen Wettkampfpraxis unterrichten können, ohne ein teures kommerzielles System zu kaufen.
 
-**Stand:** Planung abgeschlossen, Firmware-Projekt angelegt, Prototyp steht noch aus. Dieses Repository ist noch nicht zum Nachbauen geeignet.
+**Stand:** Planung abgeschlossen, Tag-Format als getestete Bibliothek umgesetzt, erster Gehäuse-Entwurf konstruiert. Gebaut und gedruckt ist noch nichts. Dieses Repository ist noch nicht zum Nachbauen geeignet.
 
-![Konzeptbild der Station](docs/bilder/station-konzept.png)
+![Gehäuse der Station, Entwurf v0.1](docs/bilder/gehaeuse-entwurf.png)
 
-Das Bild ist eine Konzeptstudie. Das Gehäuse ist noch nicht konstruiert.
+Das Bild zeigt den ersten Gehäuse-Entwurf, gerendert aus der Konstruktion. Gedruckt ist er noch nicht, die Maße der Bauteile sind Annahmen.
 
 ## Prinzip
 
@@ -27,5 +27,6 @@ Das Bild ist eine Konzeptstudie. Das Gehäuse ist noch nicht konstruiert.
 - Fahrplan: `docs/roadmap.md`
 - Firmware bauen und testen: `firmware/README.md`
 - Lizenzen: `LICENSE.md`
-- Weitere Konzeptbilder: `docs/bilder/`
+- Gehäuse-Entwurf mit Druckdateien: `hardware/gehaeuse/README.md`
+- Weitere Bilder: `docs/bilder/`
 - Für die Arbeit mit Claude Code: `CLAUDE.md` und `START.md`
